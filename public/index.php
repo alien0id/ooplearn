@@ -8,8 +8,17 @@ set_error_handler(function (int $no, string $str, string $file, int $line) {
     throw new ErrorException($str, 0, $no, $file, $line);
 });
 
-require_once __DIR__ . '/../classes/FirstClass.php';
+function debug($data) {
+    echo '<pre>' . print_r($data, true) . '</pre>';
+}
 
-$firstClass = new FirstClass();
-echo $firstClass->myFirstMethod();
-var_dump($firstClass);
+require_once __DIR__ . '/../classes/Car.php';
+
+$car1 = new Car();
+debug($car1);
+
+$car1->model = 'BMW';
+$car1->color = 'blue';
+$car1->year = 2000;
+//$car1->fuel = 'diesel'; Ошибка после 8.2
+debug($car1);
