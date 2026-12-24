@@ -8,4 +8,8 @@ set_error_handler(function (int $no, string $str, string $file, int $line) {
     throw new ErrorException($str, 0, $no, $file, $line);
 });
 
-echo "DDEV PHP !";
+require_once __DIR__ . '/../classes/FirstClass.php';
+
+$firstClass = new FirstClass();
+echo $firstClass->myFirstMethod();
+var_dump($firstClass);
