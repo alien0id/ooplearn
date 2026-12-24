@@ -1,0 +1,54 @@
+# Composer
+/vendor/
+composer.phar
+
+# Framework
+/vendor/
+/cache/
+/storage/logs/
+.env
+.env.*
+!.env.example
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+
+# Lerd
+.lerd.yaml
+.php-version
+
+# DDEV
+.ddev/
+
+# Логи, кэш, временные файлы
+*.log
+/cache/
+/tmp/
+/storage/logs/
+*.cache
+
+# Тесты и отчёты
+.phpunit.result.cache
+.phpunit.cache/
+coverage/
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# PhpStorm / JetBrains
+.idea/
+*.iml
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Игнорируем файлы БД
+/storage/*.sqlite
+/storage/*.sqlite-*
