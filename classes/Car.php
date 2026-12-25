@@ -6,6 +6,12 @@ class Car
     public $year;
     public $color = 'white';
 
+    public function __construct($model,$year,$color='white') {
+        $this->model = $model;
+        $this->year = $year;
+        $this->color = $color;
+    }
+
     public function getCarInfo()
     {
         return "Описание автомобиля: <br> 

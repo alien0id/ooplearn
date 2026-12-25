@@ -14,18 +14,8 @@ function debug($data) {
 
 require_once __DIR__ . '/../classes/Car.php';
 
-$car1 = new Car();
-
-$car1->model = 'BMW';
-$car1->color = 'blue';
-$car1->year = 2000;
-
+$car1 = new Car('YAZ', 2021, 'blue');
 echo $car1->getCarInfo();
 
-$car2 = new Car();
-
-$car2->model = 'VOLVO';
-$car2->color = 'red';
-$car2->year = 2010;
-
+$car2 = new Car('Kurka', 1986, 'green');
 echo $car2->getCarInfo();
