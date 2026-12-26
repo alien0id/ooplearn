@@ -12,10 +12,18 @@ function debug($data) {
     echo '<pre>' . print_r($data, true) . '</pre>';
 }
 
-require_once __DIR__ . '/../classes/Car.php';
+$testFile = __DIR__ . '/test.txt';
+$content = "Hello World!";
 
-$car1 = new Car('YAZ', 2021, 'blue');
-echo $car1->getCarInfo();
+//require_once __DIR__ . '/../classes/Car.php';
+require_once __DIR__ . '/../classes/Write.php';
 
-$car2 = new Car('Kurka', 1986, 'green');
-echo $car2->getCarInfo();
+//$car1 = new Car('YAZ', 2021, 'blue');
+//echo $car1->getCarInfo();
+//
+//$car2 = new Car('Kurka', 1986, 'green');
+//echo $car2->getCarInfo();
+
+$write = new Write($testFile, $content);
+var_dump($write);
+$write->writeFile();
